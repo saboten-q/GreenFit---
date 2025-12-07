@@ -1,0 +1,7 @@
+{
+  "name": "GreenFit",
+  "description": "忙しい初心者のための、枯らさない植物育成パートナー。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
